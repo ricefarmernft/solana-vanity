@@ -42,10 +42,11 @@ npm install
 Edit the target settings in vanity.js:
 
 ```bash
-const TARGET_TEXT = "rice";          // Text to match in the address
-const MATCH_MODE = "suffix";         // "suffix" (recommended) or "prefix"
-const CASE_SENSITIVE = false;        // false = case-insensitive, true = exact case
-const MAX_ATTEMPTS = 50_000_000;     // Max tries before stopping
+const OUTPUT_BASENAME = "solana-vanity-wallet"; // Base name output files
+const TARGET_TEXT = "rice";                     // Text to match in the address
+const MATCH_MODE = "suffix";                    // "suffix" (recommended) or "prefix"
+const CASE_SENSITIVE = false;                   // false = case-insensitive, true = exact case
+const MAX_ATTEMPTS = 50_000_000;                // Max tries before stopping
 ```
 
 Run the script:

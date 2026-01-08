@@ -4,8 +4,8 @@ import fs from "fs";
 import bs58 from "bs58";
 
 //  CONFIGURATION
-const OUTPUT_BASENAME = "solana-vanity-wallet";
-const OUTPUT_EXTENSION = ".txt";
+const OUTPUT_BASENAME = "solana-vanity-wallet"; // Rename base for output files
+const OUTPUT_EXTENSION = ".txt"; // Output file extension
 
 const TARGET_TEXT = "test"; // Text to match in the address
 const MATCH_MODE = "suffix"; // "prefix" or "suffix"
